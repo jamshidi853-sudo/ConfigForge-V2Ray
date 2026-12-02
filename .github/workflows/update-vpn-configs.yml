@@ -2,9 +2,6 @@ name: Update VPN Configs
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 * * * *'   # every hour at minute 00 (UTC)
-
 jobs:
   update-configs:
     runs-on: ubuntu-latest
