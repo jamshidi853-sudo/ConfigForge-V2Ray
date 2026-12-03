@@ -20,7 +20,7 @@ from collections import defaultdict
 
 URLS = [
     "https://www.v2nodes.com/subscriptions/country/all/?key=CCAD69583DBA2BF",
-    "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt",
+    
 ]
 
 OUTPUT_DIR = "configs"
