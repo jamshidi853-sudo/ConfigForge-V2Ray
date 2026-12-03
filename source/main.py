@@ -19,7 +19,7 @@ from collections import defaultdict
 # ============================== Configuration ==============================
 
 URLS = [
-    "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/",
+    "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/everything.txt",
     
 ]
 
