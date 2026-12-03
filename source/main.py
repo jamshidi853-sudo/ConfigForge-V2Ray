@@ -19,9 +19,7 @@ from collections import defaultdict
 # ============================== Configuration ==============================
 
 URLS = [
-    "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Splitted-By-Protocol/ss.txt",
-    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/shadowsocks.txt",
-    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/hysteria2.txt",
+    "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/",
     
 ]
 
