@@ -19,7 +19,7 @@ from collections import defaultdict
 # ============================== Configuration ==============================
 
 URLS = [
-    "https://www.v2nodes.com/subscriptions/country/all/?key=CCAD69583DBA2BF",
+    "https://raw.githubusercontent.com/jamshidi853-sudo/proxy/refs/heads/main/p.txt",
     
 ]
 
