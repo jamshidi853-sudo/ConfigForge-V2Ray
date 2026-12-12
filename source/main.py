@@ -19,15 +19,7 @@ from collections import defaultdict
 # ============================== Configuration ==============================
 
 URLS = [
-    "https://raw.githubusercontent.com/rtwo2/FastNodes/refs/heads/outputs/sub/protocols/hysteria.txt",
-"https://raw.githubusercontent.com/rtwo2/FastNodes/refs/heads/outputs/sub/protocols/hysteria2.txt",
-"https://raw.githubusercontent.com/rtwo2/FastNodes/refs/heads/outputs/sub/protocols/hysteria2_part2.txt",
-"https://raw.githubusercontent.com/rtwo2/FastNodes/refs/heads/outputs/sub/protocols/hysteria2_part3.txt",
-"https://raw.githubusercontent.com/rtwo2/FastNodes/refs/heads/outputs/sub/protocols/hysteria2_part4.txt",
-"https://raw.githubusercontent.com/rtwo2/FastNodes/refs/heads/outputs/sub/protocols/hysteria2_part5.txt",
-"https://raw.githubusercontent.com/rtwo2/FastNodes/refs/heads/outputs/sub/protocols/hysteria2_part6.txt",
-"https://raw.githubusercontent.com/rtwo2/FastNodes/refs/heads/outputs/sub/protocols/hysteria2_part7.txt",
-"https://raw.githubusercontent.com/rtwo2/FastNodes/refs/heads/outputs/sub/protocols/hysteria2_part8.txt",
+    "https://raw.githubusercontent.com/jamshidi853-sudo/proxy/refs/heads/main/scan.txt",
     
 ]
 
